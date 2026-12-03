@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "payment": {"bin": "970426", "account": "80003716931", "name": "NGUYỄN THÀNH TRUNG", "wallets": {"momo": {"qr": "00020101021138540010A00000072701240006971025011003446199330208QRIBFTTA53037045405100005802VN62450515MOMOW2W203161300622Ch_5W4suHKdkOIxFczlXQA6304644B", "amount": true}}},
   "plans": [
     {"id": "free", "name": {"vi": "Miễn phí", "en": "Free"}, "price": 0, "cameras": 2,
      "items": [{"vi": "Báo có người vào vùng qua Telegram kèm ảnh", "en": "Person-in-zone alerts on Telegram with a photo"},

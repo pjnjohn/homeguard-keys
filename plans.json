@@ -11,12 +11,14 @@
                {"vi": "Đủ mọi tính năng: clip, báo ngã, báo trẻ em, xem nhiều camera", "en": "Every feature: clips, fall and child alerts, multi-camera view"},
                {"vi": "Gửi mã khách hàng để nhận key", "en": "Send your customer code to get a key"}]},
     {"id": "basic", "name": {"vi": "Cơ bản", "en": "Basic"}, "price": 149000,
+     "multi_year": {"2": 279000, "3": 399000},
      "unit": {"vi": "năm", "en": "year"}, "cameras": 4,
      "items": [{"vi": "Mọi tính năng gói Miễn phí", "en": "Everything in Free"},
                {"vi": "Tối đa 4 camera", "en": "Up to 4 cameras"},
                {"vi": "Clip video khi có cảnh báo", "en": "Video clips of alerts"},
                {"vi": "Thống kê không giới hạn ngày", "en": "Statistics with no day limit"}]},
     {"id": "family", "name": {"vi": "Gia đình", "en": "Family"}, "price": 299000,
+     "multi_year": {"2": 549000, "3": 749000},
      "unit": {"vi": "năm", "en": "year"}, "cameras": 8, "highlight": true,
      "items": [{"vi": "Mọi tính năng gói Miễn phí", "en": "Everything in Free"},
                {"vi": "Clip video khi có cảnh báo", "en": "Video clips of alerts"},
@@ -25,9 +27,9 @@
                {"vi": "Xem nhiều camera cùng lúc", "en": "Watch several cameras at once"},
                {"vi": "Thống kê không giới hạn ngày", "en": "Statistics with no day limit"}]},
     {"id": "business", "name": {"vi": "Doanh nghiệp", "en": "Business"}, "price": 599000,
+     "multi_year": {"2": 1099000, "3": 1499000},
      "unit": {"vi": "năm", "en": "year"}, "cameras": 16,
      "items": [{"vi": "Mọi tính năng gói Gia đình", "en": "Everything in Family"},
                {"vi": "Tối đa 16 camera (cửa hàng, văn phòng, nhà nhiều tầng)", "en": "Up to 16 cameras (shops, offices, larger homes)"}]}
-  ],
-  "discounts": {"2": 10, "3": 20}
+  ]
 }

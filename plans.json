@@ -29,6 +29,5 @@
      "items": [{"vi": "Mọi tính năng gói Gia đình", "en": "Everything in Family"},
                {"vi": "Tối đa 16 camera (cửa hàng, văn phòng, nhà nhiều tầng)", "en": "Up to 16 cameras (shops, offices, larger homes)"}]}
   ],
-  "news": {"vi": "Mới: báo trẻ em lại gần hồ nước. Giảm 20% gói năm đến 31/12.",
-           "en": "New: child-near-pool alerts. 20% off yearly plans until 31/12."}
+  "discounts": {"2": 10, "3": 20}
 }

@@ -57,6 +57,10 @@
       "cameras": 4,
       "items": [
         {
+          "vi": "Báo có người vào vùng qua Telegram kèm ảnh",
+          "en": "Person-in-zone alerts on Telegram with a photo"
+        },
+        {
           "vi": "Tối đa 4 camera",
           "en": "Up to 4 cameras"
         },

@@ -1,36 +1,145 @@
 {
   "version": 1,
-  "payment": {"bin": "970426", "account": "80003716931", "name": "NGUYỄN THÀNH TRUNG", "wallets": {"momo": {"qr": "00020101021138540010A00000072701240006971025011003446199330208QRIBFTTA53037045405100005802VN62450515MOMOW2W203161300622Ch_5W4suHKdkOIxFczlXQA6304644B", "amount": true}}},
+  "payment": {
+    "bin": "970426",
+    "account": "80003716931",
+    "name": "NGUYỄN THÀNH TRUNG",
+    "wallets": {
+      "momo": {
+        "qr": "00020101021138540010A00000072701240006971025011003446199330208QRIBFTTA53037045405100005802VN62450515MOMOW2W203161300622Ch_5W4suHKdkOIxFczlXQA6304644B",
+        "amount": true
+      }
+    }
+  },
   "plans": [
-    {"id": "free", "name": {"vi": "Miễn phí", "en": "Free"}, "price": 0, "cameras": 2,
-     "items": [{"vi": "Báo có người vào vùng qua Telegram kèm ảnh", "en": "Person-in-zone alerts on Telegram with a photo"},
-               {"vi": "Báo camera mất kết nối", "en": "Camera offline alerts"},
-               {"vi": "Thống kê 7 ngày gần nhất", "en": "Statistics for the last 7 days"}]},
-    {"id": "trial", "name": {"vi": "Dùng thử", "en": "Trial"}, "price": 0, "cameras": 4,
-     "items": [{"vi": "Miễn phí 3–6 tháng", "en": "Free for 3–6 months"},
-               {"vi": "Tối đa 4 camera", "en": "Up to 4 cameras"},
-               {"vi": "Đủ mọi tính năng: clip, báo ngã, báo trẻ em, xem nhiều camera", "en": "Every feature: clips, fall and child alerts, multi-camera view"},
-               {"vi": "Gửi mã khách hàng để nhận key", "en": "Send your customer code to get a key"}]},
-    {"id": "basic", "name": {"vi": "Cơ bản", "en": "Basic"}, "price": 149000,
-     "multi_year": {"2": 279000, "3": 399000},
-     "unit": {"vi": "năm", "en": "year"}, "cameras": 4,
-     "items": [{"vi": "Mọi tính năng gói Miễn phí", "en": "Everything in Free"},
-               {"vi": "Tối đa 4 camera", "en": "Up to 4 cameras"},
-               {"vi": "Clip video khi có cảnh báo", "en": "Video clips of alerts"},
-               {"vi": "Thống kê không giới hạn ngày", "en": "Statistics with no day limit"}]},
-    {"id": "family", "name": {"vi": "Gia đình", "en": "Family"}, "price": 299000,
-     "multi_year": {"2": 549000, "3": 749000},
-     "unit": {"vi": "năm", "en": "year"}, "cameras": 8, "highlight": true,
-     "items": [{"vi": "Mọi tính năng gói Miễn phí", "en": "Everything in Free"},
-               {"vi": "Clip video khi có cảnh báo", "en": "Video clips of alerts"},
-               {"vi": "Báo ngã, báo trẻ em lại gần chỗ nguy hiểm", "en": "Fall and child-near-hazard alerts"},
-               {"vi": "Bật/tắt báo động riêng từng camera", "en": "Arm or disarm each camera"},
-               {"vi": "Xem nhiều camera cùng lúc", "en": "Watch several cameras at once"},
-               {"vi": "Thống kê không giới hạn ngày", "en": "Statistics with no day limit"}]},
-    {"id": "business", "name": {"vi": "Doanh nghiệp", "en": "Business"}, "price": 599000,
-     "multi_year": {"2": 1099000, "3": 1499000},
-     "unit": {"vi": "năm", "en": "year"}, "cameras": 16,
-     "items": [{"vi": "Mọi tính năng gói Gia đình", "en": "Everything in Family"},
-               {"vi": "Tối đa 16 camera (cửa hàng, văn phòng, nhà nhiều tầng)", "en": "Up to 16 cameras (shops, offices, larger homes)"}]}
+    {
+      "id": "trial",
+      "name": {
+        "vi": "Dùng thử",
+        "en": "Trial"
+      },
+      "price": 0,
+      "cameras": 4,
+      "items": [
+        {
+          "vi": "30 ngày tự động khi cài, sau đó key dùng thử 3 tháng",
+          "en": "30 days automatically on install, then a 3-month trial key"
+        },
+        {
+          "vi": "Tối đa 4 camera",
+          "en": "Up to 4 cameras"
+        },
+        {
+          "vi": "Đủ mọi tính năng: clip, báo ngã, báo trẻ em, khu vực nhân viên, xem nhiều camera",
+          "en": "Every feature: clips, fall and child alerts, staff zones, multi-camera view"
+        },
+        {
+          "vi": "Gửi mã khách hàng để nhận key",
+          "en": "Send your customer code to get a key"
+        }
+      ]
+    },
+    {
+      "id": "basic",
+      "name": {
+        "vi": "Cơ bản",
+        "en": "Basic"
+      },
+      "price": 149000,
+      "multi_year": {
+        "2": 279000,
+        "3": 399000
+      },
+      "unit": {
+        "vi": "năm",
+        "en": "year"
+      },
+      "cameras": 4,
+      "items": [
+        {
+          "vi": "Tối đa 4 camera",
+          "en": "Up to 4 cameras"
+        },
+        {
+          "vi": "Clip video khi có cảnh báo",
+          "en": "Video clips of alerts"
+        },
+        {
+          "vi": "Thống kê không giới hạn ngày",
+          "en": "Statistics with no day limit"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": {
+        "vi": "Gia đình",
+        "en": "Family"
+      },
+      "price": 299000,
+      "multi_year": {
+        "2": 549000,
+        "3": 749000
+      },
+      "unit": {
+        "vi": "năm",
+        "en": "year"
+      },
+      "cameras": 8,
+      "highlight": true,
+      "items": [
+        {
+          "vi": "Mọi tính năng gói Cơ bản",
+          "en": "Everything in Basic"
+        },
+        {
+          "vi": "Clip video khi có cảnh báo",
+          "en": "Video clips of alerts"
+        },
+        {
+          "vi": "Báo ngã, báo trẻ em lại gần chỗ nguy hiểm",
+          "en": "Fall and child-near-hazard alerts"
+        },
+        {
+          "vi": "Bật/tắt báo động riêng từng camera",
+          "en": "Arm or disarm each camera"
+        },
+        {
+          "vi": "Xem nhiều camera cùng lúc",
+          "en": "Watch several cameras at once"
+        },
+        {
+          "vi": "Thống kê không giới hạn ngày",
+          "en": "Statistics with no day limit"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": {
+        "vi": "Doanh nghiệp",
+        "en": "Business"
+      },
+      "price": 599000,
+      "multi_year": {
+        "2": 1099000,
+        "3": 1499000
+      },
+      "unit": {
+        "vi": "năm",
+        "en": "year"
+      },
+      "cameras": 16,
+      "items": [
+        {
+          "vi": "Mọi tính năng gói Gia đình",
+          "en": "Everything in Family"
+        },
+        {
+          "vi": "Tối đa 16 camera (cửa hàng, văn phòng, nhà nhiều tầng)",
+          "en": "Up to 16 cameras (shops, offices, larger homes)"
+        }
+      ]
+    }
   ]
 }
